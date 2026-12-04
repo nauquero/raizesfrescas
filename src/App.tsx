@@ -10,7 +10,7 @@ import { Definicoes } from './pages/Definicoes'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<VisaoGeral />} />
         <Route path="/vendas" element={<Vendas />} />
