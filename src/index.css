@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap');
+@import 'tailwindcss';
+
+/*
+ * Heading font: the brand wants "Kingred Modern" (a licensed display serif
+ * used in the Raízes Frescas logo). It isn't a web font we can fetch, so it
+ * can't be embedded until its .woff2/.otf files are added to this project
+ * (e.g. src/assets/fonts/). Once available, add an @font-face rule here
+ * pointing at those files — the --font-heading variable already references
+ * it first, with Fraunces (a similar warm display serif) as the visual
+ * stand-in until then.
+ */
+@font-face {
+  font-family: 'Kingred Modern';
+  src: local('Kingred Modern');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@theme {
+  --color-terracotta: #91401f;
+  --color-terracotta-dark: #7a3419;
+  --color-beige: #e8dcc2;
+  --color-cream: #f8efe5;
+  --color-sage: #a7a36a;
+  --color-sage-dark: #8a8656;
+  --color-peach: #efb994;
+  --color-brown: #38241c;
+
+  --font-sans: 'Alexandria', system-ui, sans-serif;
+  --font-heading: 'Kingred Modern', 'Fraunces', serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-brown);
+  background: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+.font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: 0.01em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-terracotta) 35%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
