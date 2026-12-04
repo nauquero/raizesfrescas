@@ -51,24 +51,6 @@ export function Sidebar() {
           </NavLink>
         ))}
       </nav>
-
-      <div className="mt-auto pt-10 relative">
-        <svg
-          viewBox="0 0 120 200"
-          className="w-28 text-white/10"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M20 190 C 20 140, 60 140, 55 90 C 50 40, 90 30, 95 10"
-            stroke="currentColor"
-            strokeWidth="3"
-          />
-          <ellipse cx="55" cy="90" rx="14" ry="22" transform="rotate(30 55 90)" fill="currentColor" />
-          <ellipse cx="40" cy="120" rx="12" ry="18" transform="rotate(-10 40 120)" fill="currentColor" />
-          <ellipse cx="90" cy="20" rx="12" ry="18" transform="rotate(40 90 20)" fill="currentColor" />
-        </svg>
-      </div>
     </aside>
   )
 }
